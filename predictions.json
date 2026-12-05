@@ -1,44 +1,62 @@
 [
     {
-        "match": "Telstar vs Groningen",
+        "match": "Bolton vs Blackburn",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-04"
+        "date": "2026-12-05"
     },
     {
-        "match": "Bayern vs SC Paderborn",
+        "match": "Middlesbrough vs Derby County",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-04"
+        "date": "2026-12-05"
     },
     {
-        "match": "Bologna vs Roma",
+        "match": "Bristol City vs Swansea",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-04"
+        "date": "2026-12-05"
     },
     {
-        "match": "Toulouse vs PSG",
+        "match": "Watford vs Millwall",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-04"
+        "date": "2026-12-05"
     },
     {
-        "match": "Sheffield Utd vs West Ham",
+        "match": "Chelsea vs Liverpool",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-04"
+        "date": "2026-12-05"
     },
     {
-        "match": "Alav\u00e9s vs Espanyol",
+        "match": "Santander vs Deportivo",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-04"
+        "date": "2026-12-05"
     },
     {
-        "match": "Sporting CP vs Mar\u00edtimo",
+        "match": "Monza vs Como 1907",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-04"
+        "date": "2026-12-05"
+    },
+    {
+        "match": "RB Leipzig vs Mainz",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-05"
+    },
+    {
+        "match": "Augsburg vs 1. FC K\u00f6ln",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-05"
+    },
+    {
+        "match": "Leverkusen vs M'gladbach",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-05"
     }
 ]
