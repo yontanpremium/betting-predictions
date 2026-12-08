@@ -1,26 +1,62 @@
 [
     {
-        "match": "Venezia FC vs Sassuolo",
+        "match": "Viking vs Feyenoord",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-07"
+        "date": "2026-12-08"
     },
     {
-        "match": "Fiorentina vs Cagliari",
+        "match": "Villarreal vs Sabah FK",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-07"
+        "date": "2026-12-08"
     },
     {
-        "match": "Sevilla FC vs M\u00e1laga",
+        "match": "Swansea vs Bolton",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-07"
+        "date": "2026-12-08"
     },
     {
-        "match": "Alverca vs Moreirense",
+        "match": "Blackburn vs Norwich",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-07"
+        "date": "2026-12-08"
+    },
+    {
+        "match": "Wrexham vs Charlton",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-08"
+    },
+    {
+        "match": "Millwall vs Sheffield Utd",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-08"
+    },
+    {
+        "match": "QPR vs Wolverhampton",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-08"
+    },
+    {
+        "match": "West Brom vs Cardiff",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-08"
+    },
+    {
+        "match": "Napoli vs Club Brugge",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-08"
+    },
+    {
+        "match": "Man United vs RB Leipzig",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-08"
     }
 ]
