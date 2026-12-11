@@ -1,8 +1,38 @@
 [
     {
-        "match": "No games today",
-        "prediction": "N/A",
-        "confidence": "0%",
-        "date": "N/A"
+        "match": "HSV vs Schalke",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-11"
+    },
+    {
+        "match": "Udinese vs Frosinone",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-11"
+    },
+    {
+        "match": "Auxerre vs Toulouse",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-11"
+    },
+    {
+        "match": "Elche vs Sevilla FC",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-11"
+    },
+    {
+        "match": "Bolton vs Wrexham",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-11"
+    },
+    {
+        "match": "Acad. Viseu vs Arouca",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-11"
     }
 ]
