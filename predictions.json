@@ -1,38 +1,62 @@
 [
     {
-        "match": "HSV vs Schalke",
+        "match": "QPR vs Watford",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-11"
+        "date": "2026-12-12"
     },
     {
-        "match": "Udinese vs Frosinone",
+        "match": "Stoke vs West Brom",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-11"
+        "date": "2026-12-12"
     },
     {
-        "match": "Auxerre vs Toulouse",
+        "match": "Preston NE vs Middlesbrough",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-11"
+        "date": "2026-12-12"
     },
     {
-        "match": "Elche vs Sevilla FC",
+        "match": "Levante vs Alav\u00e9s",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-11"
+        "date": "2026-12-12"
     },
     {
-        "match": "Bolton vs Wrexham",
+        "match": "Cagliari vs Venezia FC",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-11"
+        "date": "2026-12-12"
     },
     {
-        "match": "Acad. Viseu vs Arouca",
+        "match": "Stuttgart vs Union Berlin",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-11"
+        "date": "2026-12-12"
+    },
+    {
+        "match": "1. FC K\u00f6ln vs RB Leipzig",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-12"
+    },
+    {
+        "match": "SC Paderborn vs Elversberg",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-12"
+    },
+    {
+        "match": "Dortmund vs Augsburg",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-12"
+    },
+    {
+        "match": "Cardiff vs Southampton",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-12"
     }
 ]
