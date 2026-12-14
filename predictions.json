@@ -1,62 +1,32 @@
 [
     {
-        "match": "PSV vs Telstar",
+        "match": "Atalanta vs Genoa",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-13"
+        "date": "2026-12-14"
     },
     {
-        "match": "Lazio vs Roma",
+        "match": "Juventus vs Monza",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-13"
+        "date": "2026-12-14"
     },
     {
-        "match": "Atleti vs Valencia",
+        "match": "Hull City vs Tottenham",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-13"
+        "date": "2026-12-14"
     },
     {
-        "match": "Willem II vs Den Haag",
+        "match": "Espanyol vs Celta",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-13"
+        "date": "2026-12-14"
     },
     {
-        "match": "Groningen vs Feyenoord",
+        "match": "SL Benfica vs Braga",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-13"
-    },
-    {
-        "match": "Inter vs Torino",
-        "prediction": "Over 1.5 Goals",
-        "confidence": "91%",
-        "date": "2026-12-13"
-    },
-    {
-        "match": "Lorient vs Lille",
-        "prediction": "Over 1.5 Goals",
-        "confidence": "91%",
-        "date": "2026-12-13"
-    },
-    {
-        "match": "Arsenal vs Bournemouth",
-        "prediction": "Over 1.5 Goals",
-        "confidence": "91%",
-        "date": "2026-12-13"
-    },
-    {
-        "match": "Lincoln City vs Norwich",
-        "prediction": "Over 1.5 Goals",
-        "confidence": "91%",
-        "date": "2026-12-13"
-    },
-    {
-        "match": "Sunderland vs Nottingham",
-        "prediction": "Over 1.5 Goals",
-        "confidence": "91%",
-        "date": "2026-12-13"
+        "date": "2026-12-14"
     }
 ]
