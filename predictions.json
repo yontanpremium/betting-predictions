@@ -1,32 +1,8 @@
 [
     {
-        "match": "Atalanta vs Genoa",
-        "prediction": "Over 1.5 Goals",
-        "confidence": "91%",
-        "date": "2026-12-14"
-    },
-    {
-        "match": "Juventus vs Monza",
-        "prediction": "Over 1.5 Goals",
-        "confidence": "91%",
-        "date": "2026-12-14"
-    },
-    {
-        "match": "Hull City vs Tottenham",
-        "prediction": "Over 1.5 Goals",
-        "confidence": "91%",
-        "date": "2026-12-14"
-    },
-    {
-        "match": "Espanyol vs Celta",
-        "prediction": "Over 1.5 Goals",
-        "confidence": "91%",
-        "date": "2026-12-14"
-    },
-    {
-        "match": "SL Benfica vs Braga",
-        "prediction": "Over 1.5 Goals",
-        "confidence": "91%",
-        "date": "2026-12-14"
+        "match": "No games today",
+        "prediction": "N/A",
+        "confidence": "0%",
+        "date": "N/A"
     }
 ]
