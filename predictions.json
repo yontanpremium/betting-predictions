@@ -1,8 +1,32 @@
 [
     {
-        "match": "No games today",
-        "prediction": "N/A",
-        "confidence": "0%",
-        "date": "N/A"
+        "match": "Frosinone vs Lazio",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-18"
+    },
+    {
+        "match": "Telstar vs Willem II",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-18"
+    },
+    {
+        "match": "Bayern vs Bremen",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-18"
+    },
+    {
+        "match": "Lecce vs Inter",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-18"
+    },
+    {
+        "match": "West Brom vs Sheffield Utd",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-18"
     }
 ]
