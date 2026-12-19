@@ -1,32 +1,62 @@
 [
     {
-        "match": "Frosinone vs Lazio",
+        "match": "Bristol City vs Cardiff",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-18"
+        "date": "2026-12-19"
     },
     {
-        "match": "Telstar vs Willem II",
+        "match": "Brentford vs Newcastle",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-18"
+        "date": "2026-12-19"
     },
     {
-        "match": "Bayern vs Bremen",
+        "match": "Millwall vs Charlton",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-18"
+        "date": "2026-12-19"
     },
     {
-        "match": "Lecce vs Inter",
+        "match": "Swansea vs Preston NE",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-18"
+        "date": "2026-12-19"
     },
     {
-        "match": "West Brom vs Sheffield Utd",
+        "match": "Watford vs Bolton",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-18"
+        "date": "2026-12-19"
+    },
+    {
+        "match": "Birmingham vs West Ham",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-19"
+    },
+    {
+        "match": "Sevilla FC vs Santander",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-19"
+    },
+    {
+        "match": "Sassuolo vs Parma",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-19"
+    },
+    {
+        "match": "Leverkusen vs Frankfurt",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-19"
+    },
+    {
+        "match": "Mainz vs 1. FC K\u00f6ln",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-19"
     }
 ]
