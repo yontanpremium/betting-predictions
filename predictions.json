@@ -1,62 +1,26 @@
 [
     {
-        "match": "NEC vs Den Haag",
+        "match": "Rio Ave vs SL Benfica",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-20"
+        "date": "2026-12-21"
     },
     {
-        "match": "Fiorentina vs Bologna",
+        "match": "Chelsea vs Aston Villa",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-20"
+        "date": "2026-12-21"
     },
     {
-        "match": "Rayo Vallecano vs M\u00e1laga",
+        "match": "Athletic vs Real Betis",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-20"
+        "date": "2026-12-21"
     },
     {
-        "match": "Feyenoord vs Twente",
+        "match": "Famalic\u00e3o vs Porto",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-20"
-    },
-    {
-        "match": "Cambuur vs Groningen",
-        "prediction": "Over 1.5 Goals",
-        "confidence": "91%",
-        "date": "2026-12-20"
-    },
-    {
-        "match": "Venezia FC vs Monza",
-        "prediction": "Over 1.5 Goals",
-        "confidence": "91%",
-        "date": "2026-12-20"
-    },
-    {
-        "match": "Nottingham vs Everton",
-        "prediction": "Over 1.5 Goals",
-        "confidence": "91%",
-        "date": "2026-12-20"
-    },
-    {
-        "match": "Sunderland vs Crystal Palace",
-        "prediction": "Over 1.5 Goals",
-        "confidence": "91%",
-        "date": "2026-12-20"
-    },
-    {
-        "match": "Torino vs Cagliari",
-        "prediction": "Over 1.5 Goals",
-        "confidence": "91%",
-        "date": "2026-12-20"
-    },
-    {
-        "match": "Brighton Hove vs Ipswich Town",
-        "prediction": "Over 1.5 Goals",
-        "confidence": "91%",
-        "date": "2026-12-20"
+        "date": "2026-12-21"
     }
 ]
