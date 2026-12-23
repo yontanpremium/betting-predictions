@@ -1,14 +1,8 @@
 [
     {
-        "match": "Braga vs Acad. Viseu",
-        "prediction": "Over 1.5 Goals",
-        "confidence": "91%",
-        "date": "2026-12-22"
-    },
-    {
-        "match": "Sporting CP vs Estoril Praia",
-        "prediction": "Over 1.5 Goals",
-        "confidence": "91%",
-        "date": "2026-12-22"
+        "match": "No games today",
+        "prediction": "N/A",
+        "confidence": "0%",
+        "date": "N/A"
     }
 ]
