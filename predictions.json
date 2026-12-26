@@ -1,8 +1,62 @@
 [
     {
-        "match": "No games today",
-        "prediction": "N/A",
-        "confidence": "0%",
-        "date": "N/A"
+        "match": "Sheffield Utd vs Middlesbrough",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-26"
+    },
+    {
+        "match": "Bolton vs Burnley",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-26"
+    },
+    {
+        "match": "Aston Villa vs Leeds United",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-26"
+    },
+    {
+        "match": "Wolverhampton vs Swansea",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-26"
+    },
+    {
+        "match": "Fulham vs Brighton Hove",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-26"
+    },
+    {
+        "match": "Charlton vs Southampton",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-26"
+    },
+    {
+        "match": "Stoke vs Wrexham",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-26"
+    },
+    {
+        "match": "Blackburn vs Birmingham",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-26"
+    },
+    {
+        "match": "Everton vs Sunderland",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-26"
+    },
+    {
+        "match": "Lincoln City vs West Brom",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-26"
     }
 ]
