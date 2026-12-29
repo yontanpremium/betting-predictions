@@ -1,20 +1,62 @@
 [
     {
-        "match": "Mar\u00edtimo vs Braga",
+        "match": "Wrexham vs Blackburn",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-28"
+        "date": "2026-12-29"
     },
     {
-        "match": "Gil Vicente vs Arouca",
+        "match": "Casa Pia vs Famalic\u00e3o",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-28"
+        "date": "2026-12-29"
     },
     {
-        "match": "Porto vs CD Nacional",
+        "match": "Hull City vs Leeds United",
         "prediction": "Over 1.5 Goals",
         "confidence": "91%",
-        "date": "2026-12-28"
+        "date": "2026-12-29"
+    },
+    {
+        "match": "Tottenham vs Brighton Hove",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-29"
+    },
+    {
+        "match": "West Brom vs Preston NE",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-29"
+    },
+    {
+        "match": "Bristol City vs Stoke",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-29"
+    },
+    {
+        "match": "Burnley vs Lincoln City",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-29"
+    },
+    {
+        "match": "Swansea vs QPR",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-29"
+    },
+    {
+        "match": "Middlesbrough vs Bolton",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-29"
+    },
+    {
+        "match": "Norwich vs Charlton",
+        "prediction": "Over 1.5 Goals",
+        "confidence": "91%",
+        "date": "2026-12-29"
     }
 ]
