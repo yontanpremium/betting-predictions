@@ -1,50 +1,8 @@
 [
     {
-        "match": "Man United vs Sunderland",
-        "prediction": "Over 1.5 Goals",
-        "confidence": "91%",
-        "date": "2026-12-30"
-    },
-    {
-        "match": "Fulham vs Arsenal",
-        "prediction": "Over 1.5 Goals",
-        "confidence": "91%",
-        "date": "2026-12-30"
-    },
-    {
-        "match": "Crystal Palace vs Bournemouth",
-        "prediction": "Over 1.5 Goals",
-        "confidence": "91%",
-        "date": "2026-12-30"
-    },
-    {
-        "match": "Newcastle vs Nottingham",
-        "prediction": "Over 1.5 Goals",
-        "confidence": "91%",
-        "date": "2026-12-30"
-    },
-    {
-        "match": "Coventry City vs Brentford",
-        "prediction": "Over 1.5 Goals",
-        "confidence": "91%",
-        "date": "2026-12-30"
-    },
-    {
-        "match": "Aston Villa vs Liverpool",
-        "prediction": "Over 1.5 Goals",
-        "confidence": "91%",
-        "date": "2026-12-30"
-    },
-    {
-        "match": "Estoril Praia vs Alverca",
-        "prediction": "Over 1.5 Goals",
-        "confidence": "91%",
-        "date": "2026-12-30"
-    },
-    {
-        "match": "Ipswich Town vs Chelsea",
-        "prediction": "Over 1.5 Goals",
-        "confidence": "91%",
-        "date": "2026-12-30"
+        "match": "No games today",
+        "prediction": "N/A",
+        "confidence": "0%",
+        "date": "N/A"
     }
 ]
